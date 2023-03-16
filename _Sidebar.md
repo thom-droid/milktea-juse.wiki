@@ -1,3 +1,4 @@
+# 배포
 
 - [v1.1.0](https://github.com/thom-droid/milktea-juse/wiki/Release-Note#v110)
 - [v1.2.0](https://github.com/thom-droid/milktea-juse/wiki/Release-Note#v120)
