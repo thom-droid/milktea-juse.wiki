@@ -1,5 +1,5 @@
 # Home
-- [main](https://github.com/thom-droid/milktea-juse/wiki/Home)
+- [Home](https://github.com/thom-droid/milktea-juse/wiki/Home)
 
 # Release
 ## 팀프로젝트
