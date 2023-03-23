@@ -125,7 +125,7 @@ v1과 비교해서 가장 크게 달라진 점은 다음과 같습니다.
 - 소셜 로그인 관련 클래스 리팩토링 및 프로퍼티에서 코드로 얻어오도록 변경
 - 관련 PR: [pr1](https://github.com/thom-droid/milktea-juse/pull/6), [pr2](https://github.com/thom-droid/milktea-juse/pull/11)
 
-# 2.1.3
+# v2.1.3
 2023-02-27
 
 ## 업데이트 내역
@@ -134,7 +134,7 @@ v1과 비교해서 가장 크게 달라진 점은 다음과 같습니다.
 - @TestPropertySource, @RecordApplicationEvents 활용하여 테스트 코드 수정 및 추가 작성
 - 관련 PR: [pr1](https://github.com/thom-droid/milktea-juse/pull/14), [pr2](https://github.com/thom-droid/milktea-juse/pull/15)
 
-# 2.1.4
+# v2.1.4
 2023-03-03
 
 ## 업데이트 내역
@@ -143,7 +143,7 @@ v1과 비교해서 가장 크게 달라진 점은 다음과 같습니다.
 - 관련 테스트 추가
 - 관련 PR: [pr1](https://github.com/thom-droid/milktea-juse/pull/16), [pr2](https://github.com/thom-droid/milktea-juse/pull/18)
 
-# 2.1.5
+# v2.1.5
 2023-03-15
 
 ## 업데이트 내역
