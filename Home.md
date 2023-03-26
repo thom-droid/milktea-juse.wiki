@@ -23,6 +23,6 @@ v1.1.0 부터 v1.3.0 까지는 프론트 팀과 함께 작업하며 5주간 진�
 v2.1.1 부터는 개인적으로 리팩토링 및 기능을 추가하여 반영한 배포입니다. 
 
 v1과 가장 큰 차이점은 서버 구성 측면(로컬에서 AWS로 변경, CI/CD 파이프라인 구축)과 기능 및 리팩토링(알림 기능, 테스트 케이스 및 코드 리팩토링)이 추가된 점입니다.
-자세한 내용은 [Release](https://github.com/thom-droid/milktea-juse/wiki/Release-Note)을 통해서 확인이 가능합니다.
+자세한 내용은 우측의 Release 탭을 통해서 확인이 가능합니다.
 
 개인 개발을 진행하면서 배운 점은 [노션 블로그](https://thom-droid.notion.site/Hyeonsu-Bang-Blog-9cc39206bfcb44e9b022fe6065d27c11)로 정리하고 있습니다.
