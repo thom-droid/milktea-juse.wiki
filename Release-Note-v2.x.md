@@ -56,4 +56,14 @@ v1과 비교해서 가장 크게 달라진 점은 다음과 같습니다.
 - integration, unit 테스트 코드 추가 
 - 관련 PR: [pr1](https://github.com/thom-droid/milktea-juse/pull/20)
 
+# v2.1.6
+2023-04-11
+
+## 업데이트 내역
+- 알림 기능 프론트에 표시되지 않던 문제 해결
+- api 변경으로 인해 특정 페이지 렌더링 되지 않던 문제 해결 
+- 알림 목록 불러오기 (토글)
+- 리팩토링 (유틸 클래스 추가, 테스트 케이스) 
+- 테스트 코드 
+- 관련 PR: [pr1](https://github.com/thom-droid/milktea-juse/pull/49)
 
