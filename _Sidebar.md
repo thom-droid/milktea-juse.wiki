@@ -13,3 +13,4 @@
 - [v2.1.3](https://github.com/thom-droid/milktea-juse/wiki/Release-Note-v2.x#v213)
 - [v2.1.4](https://github.com/thom-droid/milktea-juse/wiki/Release-Note-v2.x#v214)
 - [v2.1.5](https://github.com/thom-droid/milktea-juse/wiki/Release-Note-v2.x#v215)
+- [v2.1.6](https://github.com/thom-droid/milktea-juse/wiki/Release-Note-v2.x#v216)
